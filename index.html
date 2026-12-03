@@ -1,33 +1,38 @@
 <!DOCTYPE html>
-<html>
-  <head>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SunnyThursdays</title>
-    <link href="style.css" rel="stylesheet" type="text/css" media="all">
-  </head>
-  
-  <body>
-  <span id=top></span>
-  <div class=header-gap></div>  
-  <div class=page-wrapper>
-    <div class=top-section-wrapper>
-      <div class=top-section>
-        <div class=right>
-          <div class=nav id=topnav>
-            <a href="/">Home</a> 
-            <a href="/info">Info</a> 
-            <a href="/news">News</a>
-            <a href="/works">Works</a>
-            <a href="/updates">Updates</a>
-          </div>
-        </div>
-        <div class=left>
-          <h1 style="color:palevioletred;">SunnyThursdays</h1>
-        </div>
-      </div>
-    </div>
-  </div>  
-  </body>
-  <script data-goatcounter="//sunnythursdays.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/internal/css/index.css">
+</head>
+
+<body>
+    <video class="video-background" autoplay muted loop playsinline>
+        <source src="/internal/media/background.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+    </video>
+    <div class="overlay"></div>
+    <header class="navbar">
+        <a href="#" class="logo">SunnyThursdays</a>
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="/info">Info</a></li>
+                <li><a href="/music/">Music</a></li>
+                <li><a href="/news/">News</a></li>
+                <li><a href="/links">Links</a></li>
+            </ul>
+        </nav>
+    </header>
+    <script src="/st26/internal/js/index.js"></script>
+    <script data-goatcounter="//sunnythursdays.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
 </html>
