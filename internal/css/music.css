@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background: #ffffff;
+    color: #111111;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.navbar {
+    width: 100%;
+    padding: 25px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #111111;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #111111;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: opacity 0.3s ease;
+}
+
+.nav-links a:hover {
+    opacity: 0.5;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: #111111;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.discography {
+    width: 88%;
+    max-width: 1400px;
+    margin: 70px auto 100px;
+}
+
+.page-heading {
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    font-size: 14px;
+    color: #777777;
+    font-weight: 500;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 9px 18px;
+    border: 1px solid #dddddd;
+    border-radius: 30px;
+    background: white;
+    color: #333333;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.filter-btn:hover {
+    border-color: #111111;
+    color: #111111;
+}
+
+.filter-btn.active {
+    background: #111111;
+    color: white;
+    border-color: #111111;
+}
+
+.release-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 45px 25px;
+}
+
+.release-card {
+    display: block;
+    text-decoration: none;
+    color: #111111;
+    min-width: 0;
+    transition: opacity 0.25s ease;
+}
+
+.release-card:hover {
+    opacity: 0.75;
+}
+
+.cover {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #eeeeee;
+}
+
+.cover img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.release-card:hover .cover img {
+    transform: scale(1.04);
+}
+
+.release-info {
+    margin-top: 14px;
+}
+
+.release-info h2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.release-info p {
+    font-size: 12px;
+    color: #888888;
+    font-weight: 500;
+}
+
+.empty-message {
+    display: none;
+    text-align: center;
+    padding: 60px 0;
+    color: #888888;
+    font-size: 14px;
+}
+
+.footer {
+    width: 100%;
+    padding: 25px 6%;
+    border-top: 1px solid #eeeeee;
+    text-align: center;
+    color: #999999;
+    font-size: 12px;
+}
+
+@media (max-width: 1000px) {
+
+    .release-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 6%;
+        width: 190px;
+        padding: 25px;
+        background: white;
+        border: 1px solid #eeeeee;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 20px;
+        z-index: 100;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .discography {
+        width: 88%;
+        margin-top: 45px;
+    }
+
+    .release-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 15px;
+    }
+
+    .release-info h2 {
+        font-size: 14px;
+    }
+
+    .filters {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .release-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
