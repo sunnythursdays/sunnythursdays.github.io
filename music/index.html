@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music | SunnyThursdays</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/internal/css/music.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">MY ARTIST NAME</a>
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="/info">Info</a></li>
+                <li><a href="/music/">Music</a></li>
+                <li><a href="/news/">News</a></li>
+                <li><a href="/links">Links</a></li>
+            </ul>
+        </nav>
+    </header>
+  
+    <main class="discography">
+        <div class="page-heading">
+            <h1>Discography</h1>
+        </div>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="major">
+                All
+            </button>            
+            <button class="filter-btn" data-filter="single">
+                Singles
+            </button>
+            <button class="filter-btn" data-filter="mixtape">
+                Mixtapes
+            </button>
+            <button class="filter-btn" data-filter="remix">
+                Remixes
+            </button>
+            <button class="filter-btn" data-filter="collab">
+                Collabs
+            </button>
+        </div>
+        
+        <section class="release-grid" id="releaseGrid">
+        
+            <a href="/st26/music/hbms-conallia"
+               class="release-card"
+               data-category="collab remix"
+               data-major="true">
+                <div class="cover">
+                    <img src="/internal/media/hbms-cr-cover.jpg"
+                         alt="Collaboration cover art">
+                </div>
+                <div class="release-info">
+                    <h2>Heaven (By my side) [conallia Remix]</h2>
+                    <p>Remix · 2026</p>
+                </div>
+
+            </a>
+            
+            <a href="/st26/music/flowering"
+               class="release-card"
+               data-category="mixtape"
+               data-major="true">
+                <div class="cover">
+                    <img src="/internal/media/flowering-cover.jpg"
+                         alt="Flowering cover art">
+                </div>
+                <div class="release-info">
+                    <h2>Flowering</h2>
+                    <p>Mixtape · 2026</p>
+                </div>
+            </a>
+            
+            <a href="#"
+               class="release-card"
+               data-category="single"
+               data-major="true">
+                <div class="cover">
+                    <img src="/"
+                         alt="Inspiration / Girls next door cover art">
+                </div>
+                <div class="release-info">
+                    <h2>Inspiration / Girls next door</h2>
+                    <p>Single · 2026</p>
+                </div>
+            </a>
+            
+            <a href="/st26/music/hbms"
+               class="release-card"
+               data-category="collab"
+               data-major="true">
+                <div class="cover">
+                    <img src="/internal/media/hbms-sf-cover.jpg"
+                         alt="Synchronic Function cover art">
+                </div>
+                <div class="release-info">
+                    <h2>Heaven (By my side)</h2>
+                    <p>Track 4 of "Synchronic Function" · 2026</p>
+                </div>
+            </a>
+            
+            <a href="#"
+               class="release-card"
+               data-category="single"
+               data-major="true">
+                <div class="cover">
+                    <img src="/"
+                         alt="I love music cover art">
+                </div>
+                <div class="release-info">
+                    <h2>I love music</h2>
+                    <p>Single · 2026</p>
+                </div>
+            </a>
+            
+            <a href="#"
+               class="release-card"
+               data-category="single"
+               data-major="true">
+                <div class="cover">
+                    <img src="/"
+                         alt="Limelight cover art">
+                </div>
+                <div class="release-info">
+                    <h2>Limelight</h2>
+                    <p>Single · 2026</p>
+                </div>
+            </a>
+            
+            <a href="#"
+               class="release-card"
+               data-category="single"
+               data-major="true">
+                <div class="cover">
+                    <img src="/"
+                         alt="Honesty cover art">
+                </div>
+                <div class="release-info">
+                    <h2>Honesty</h2>
+                    <p>Single · 2026</p>
+                </div>
+            </a>
+            
+            <a href="#"
+               class="release-card"
+               data-category="single"
+               data-major="true">
+                <div class="cover">
+                    <img src="/"
+                         alt="Baby deer cover art">
+                </div>
+                <div class="release-info">
+                    <h2>Baby deer</h2>
+                    <p>Single · 2026</p>
+                </div>
+            </a>
+            
+            <a href="#"
+               class="release-card"
+               data-category="single"
+               data-major="true">
+                <div class="cover">
+                    <img src="/"
+                         alt="Sunny side up cover art">
+                </div>
+                <div class="release-info">
+                    <h2>Sunny side up</h2>
+                    <p>Single · 2026</p>
+                </div>
+            </a>
+            
+            <a href="/music/atkol"
+               class="release-card"
+               data-category="single"
+               data-major="true">
+                <div class="cover">
+                    <img src="/st26/internal/media/atkol-cover.jpg"
+                         alt="A thursday kind of love cover art">
+                </div>
+                <div class="release-info">
+                    <h2>A thursday kind of love</h2>
+                    <p>Single · 2025</p>
+                </div>
+            </a>
+        </section>
+      
+        <!-- empty state -->
+        <p class="empty-message" id="emptyMessage">
+            No releases found.
+        </p>
+    </main>
+    <footer class="footer">
+        <p>© 2026 SunnyThursdays</p>
+    </footer>
+    <script src="/internal/js/music.js"></script>
+</body>
+</html>
