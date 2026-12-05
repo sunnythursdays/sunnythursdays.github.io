@@ -1,35 +1,173 @@
 <!DOCTYPE html>
-<html>
-  <head>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404</title>
-    <link href="style.css" rel="stylesheet" type="text/css" media="all">
+    <title>404 | Page Not Found</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
     <style>
-      body {
-        background: floralwhite;
-        background: url("/site/pics/02.jpg") fixed no-repeat;
-        background-size: cover;
-      }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #ffffff;
+            color: #111111;
+            font-family: 'Quicksand', sans-serif;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 40px 20px;
+        }
+
+        .error-page {
+            width: 100%;
+            max-width: 550px;
+            text-align: center;
+        }
+
+        .error-code {
+            font-size: clamp(80px, 18vw, 140px);
+            font-weight: 700;
+            letter-spacing: -8px;
+            line-height: 1;
+            margin-bottom: 15px;
+        }
+
+        .error-title {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .error-description {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #888888;
+            margin-bottom: 30px;
+        }
+
+        .home-button {
+            display: inline-block;
+            padding: 11px 24px;
+            border: 1px solid #111111;
+            border-radius: 30px;
+
+            color: #111111;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+
+            transition: all 0.25s ease;
+        }
+
+        .home-button:hover {
+            background: #111111;
+            color: #ffffff;
+        }
+
+        .video-section {
+            margin-top: 65px;
+        }
+
+        .video-container {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #eeeeee;
+            overflow: hidden;
+        }
+
+        .video-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .footer {
+            margin-top: 35px;
+            font-size: 10px;
+            color: #aaaaaa;
+        }
+
+        @media (max-width: 480px) {
+
+            .error-title {
+                font-size: 19px;
+            }
+
+            .error-description {
+                font-size: 12px;
+            }
+
+            .video-section {
+                margin-top: 50px;
+            }
+
+        }
     </style>
-  </head>
-  <body>
-  <div class=header-gap></div>
-  <div class=page-wrapper>
-    <div class=top-section-wrapper>
-      <div class=top-section>
-        <div class=right>
-        </div>
-        <div class=left>
-          <h1 style="color:palevioletred;">Page Not Found</h1>
-          <p>
-            agh!!! how did you get here? lemme guess, it's because i haven't added a file yet, hmm? 
-            or... GASP!! are you trying to dig deep in an attempt to find some secret content?! 
-            i will tell you right now, this website doesn't contain any easter eggs. sorry! 
-            either way, you seem to be lost... <a href="/">let's go back home!</a>
-          </p>
-        </div>
-      </div>
-    </div>
-  </body>
+</head>
+
+<body>
+
+    <main class="error-page">
+
+        <section class="error-content">
+            <h1 class="error-code">404</h1>
+            <h2 class="error-title">oops! well this is awkward.</h2>
+            <p class="error-description">
+                the page you're looking for doesn't exist,<br>
+                or maybe you're just lost idk.
+            </p>
+
+            <a href="index.html" class="home-button">
+                ← Back to Homepage
+            </a>
+
+        </section>
+
+        <section class="video-section">
+
+            <div class="video-container">
+                <iframe
+                    id="randomVideo"
+                    src=""
+                    title="Random YouTube video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 SunnyThursdays</p>
+        </footer>
+
+    </main>
+
+    <script>
+        const videos = [
+            "zhHB4dZTChw",
+            "yduFuBC4whg",
+            "YeSw8Q_I0xY",
+            "Mgd-rPsrdQo",
+            "amOSaNX7KJg"
+
+        ];
+        const randomIndex = Math.floor(
+            Math.random() * videos.length
+        );
+        const selectedVideo = videos[randomIndex];
+        document.getElementById("randomVideo").src =
+            "https://www.youtube.com/embed/" + selectedVideo;
+    </script>
+</body>
 </html>
