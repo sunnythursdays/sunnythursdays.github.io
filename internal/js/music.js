@@ -1,3 +1,8 @@
+
+/* =========================
+   DISCOGRAPHY FILTER
+========================= */
+
 const filterButtons = document.querySelectorAll(".filter-btn");
 const releaseCards = document.querySelectorAll(".release-card");
 const emptyMessage = document.getElementById("emptyMessage");
@@ -6,10 +11,12 @@ filterButtons.forEach(button => {
 
     button.addEventListener("click", () => {
 
+        // Remove active state from all buttons
         filterButtons.forEach(btn => {
             btn.classList.remove("active");
         });
 
+        // Activate selected button
         button.classList.add("active");
 
         const filter = button.dataset.filter;
@@ -36,6 +43,7 @@ filterButtons.forEach(button => {
 
         });
 
+        // Show message if no results
         emptyMessage.style.display =
             visibleCount === 0 ? "block" : "none";
 
@@ -57,6 +65,8 @@ menuToggle.addEventListener("click", () => {
 
 });
 
+
+// Close menu after clicking a navigation link
 document.querySelectorAll(".nav-links a").forEach(link => {
 
     link.addEventListener("click", () => {
