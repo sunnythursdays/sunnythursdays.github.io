@@ -61,7 +61,7 @@ menuToggle.addEventListener("click", () => {
     const isOpen = navLinks.classList.contains("active");
 
     menuToggle.setAttribute("aria-expanded", isOpen);
-    menuToggle.textContent = isOpen ? "âœ•" : "â˜°";
+    menuToggle.textContent = isOpen ? "☰" : "☰";
 
 });
 
@@ -74,7 +74,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
         navLinks.classList.remove("active");
 
         menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.textContent = "â˜°";
+        menuToggle.textContent = "☰";
 
     });
 
