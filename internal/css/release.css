@@ -1,0 +1,312 @@
+body {
+    background: #ffffff;
+    color: #111111;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.release-page {
+    width: 85%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px 0 80px;
+}
+
+.back-button {
+    display: inline-block;
+    margin-bottom: 55px;
+    color: #777777;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.back-button:hover {
+    color: #111111;
+}
+
+.release-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    margin-bottom: 90px;
+}
+
+.release-cover {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #eeeeee;
+    overflow: hidden;
+}
+
+.release-cover img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.release-type {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #888888;
+    margin-bottom: 15px;
+}
+
+.release-details h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+.release-artist {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.release-description {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+.release-metadata {
+    margin-bottom: 30px;
+}
+
+.release-metadata p {
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: #666666;
+}
+
+.release-metadata span {
+    color: #111111;
+    font-weight: 700;
+}
+
+.streaming-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.streaming-links a {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 1px solid #dddddd;
+    border-radius: 30px;
+    color: #111111;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.streaming-links a:hover {
+    background: #111111;
+    color: #ffffff;
+    border-color: #111111;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #dddddd;
+    margin-bottom: 10px;
+}
+
+.section-heading h2,
+.credits-section h2 {
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.section-heading span {
+    color: #888888;
+    font-size: 12px;
+}
+
+.tracklist-section {
+    margin-bottom: 85px;
+}
+
+.track {
+    border-bottom: 1px solid #eeeeee;
+}
+
+.track summary {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 5px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.track summary::-webkit-details-marker {
+    display: none;
+}
+
+.track-number {
+    font-size: 12px;
+    color: #999999;
+    width: 25px;
+}
+
+.track-title {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.track-duration {
+    font-size: 12px;
+    color: #999999;
+}
+
+.track-arrow {
+    font-size: 19px;
+    font-weight: 400;
+    width: 20px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.track[open] .track-arrow {
+    transform: rotate(45deg);
+}
+
+.track-content {
+    padding: 5px 45px 30px;
+    animation: fadeIn 0.2s ease;
+}
+
+.track-credits {
+    margin-bottom: 25px;
+}
+
+.track-credits p,
+.credits-content p {
+    font-size: 12px;
+    line-height: 2;
+    color: #777777;
+}
+
+.track-credits span,
+.credits-content span {
+    color: #111111;
+    font-weight: 700;
+}
+
+.track-lyrics {
+    margin-bottom: 25px;
+}
+
+.track-lyrics h3 {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.track-lyrics p {
+    font-size: 13px;
+    line-height: 2;
+    color: #777777;
+}
+
+.track-link {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #111111;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.credits-section {
+    margin-bottom: 85px;
+}
+
+.credits-section h2 {
+    padding-bottom: 18px;
+    border-bottom: 1px solid #dddddd;
+    margin-bottom: 15px;
+}
+
+.release-footer {
+    padding-top: 25px;
+    border-top: 1px solid #eeeeee;
+    text-align: center;
+    color: #999999;
+    font-size: 11px;
+    line-height: 2;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .release-page {
+        width: 88%;
+        padding-top: 25px;
+    }
+
+    .back-button {
+        margin-bottom: 35px;
+    }
+
+    .release-header {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 65px;
+    }
+
+    .release-cover {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .release-details h1 {
+        font-size: 38px;
+    }
+
+    .track-content {
+        padding-left: 25px;
+        padding-right: 15px;
+    }
+
+    .tracklist-section,
+    .credits-section {
+        margin-bottom: 60px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .track summary {
+        gap: 10px;
+    }
+
+    .track-title {
+        font-size: 12px;
+    }
+
+}
