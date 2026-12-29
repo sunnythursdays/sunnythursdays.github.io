@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sampaguita (TBA mix)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/internal/css/release.css">
+</head>
+
+<body>
+    <main class="release-page" data-show-tracklist="true">
+
+        <a href="/music/" class="back-button">
+            ← Back to Discography
+        </a>
+
+        <section class="release-header">
+
+            <div class="release-cover">
+                <img src="/internal/media/smpgt-f4y-cover.jpg"
+                     alt="Sampaguita (TBA mix) cover art">
+            </div>
+
+            <div class="release-details">
+                <h1>Sampaguita (TBA mix)</h1>
+                <p class="release-artist">SunnyThursdays, TBA</p>
+                <p class="release-type">Remix · 2027</p>
+                <p class="release-description">
+                </p>
+                
+                <div class="release-metadata">
+                    <p><span>Release Date:</span> TBA</p>
+                    <p><span>Genre(s):</span> TBA</p>
+                </div>
+
+                <div class="streaming-links">
+                    <a href="https://sunnythursdays.bandcamp.com/track/"
+                       target="_blank" rel="noopener noreferrer">
+                        Bandcamp ↗
+                    </a>
+                    <a href="https://open.spotify.com/album/"
+                       target="_blank" rel="noopener noreferrer">
+                        Spotify ↗
+                    </a>
+                    <a href="https://www.youtube.com/watch"
+                       target="_blank" rel="noopener noreferrer">
+                        YouTube ↗
+                    </a>
+                    <a href="https://music.apple.com/us/album/"
+                       target="_blank" rel="noopener noreferrer">
+                        Apple Music ↗
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="credits-section">
+            <h2>Credits</h2>
+            <div class="credits-content">
+                <p><span>Lyrics + Composition + Cover Art </span><br/>SunnyThursdays</p><br/>
+                <p><span>Remix + Arrangement </span><br/>TBA</p><br/>
+            </div>
+        </section>
+        <footer class="release-footer">
+            <p>© 2026 SunnyThursdays</p>
+            <p>thank you for listening!</p>
+        </footer>
+    </main>
+    <script src="/internal/js/release.js"></script>
+</body>
+</html>
